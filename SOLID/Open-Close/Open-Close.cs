@@ -20,6 +20,8 @@
     // "در این کلاس متد این متد برای تغییر بسته نیست ولی منطق این متد مدام باید تغییر بکند"
 }
 
+
+//Solution ✅
 namespace SOLID.Open_Close.Solution
 {
     abstract class Notification

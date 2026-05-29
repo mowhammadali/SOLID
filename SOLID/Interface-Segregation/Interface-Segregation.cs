@@ -30,6 +30,8 @@
     }
 }
 
+
+//Solution ✅
 namespace SOLID.Interface_Segregation.Solution
 {
     public interface IPrinter
